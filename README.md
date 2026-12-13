@@ -18,20 +18,19 @@
 ## Table of Contents
 
 1. [About the Project](#about-the-project)
-2. [Screenshots](#screenshots)
-3. [Features](#features)
-4. [Tech Stack](#tech-stack)
-5. [Getting Started](#getting-started)
-6. [Why React? What Changed](#why-react-what-changed)
-7. [Folder Structure](#folder-structure)
-8. [How It Works](#how-it-works)
-9. [Color Palette](#color-palette)
-10. [Responsive Design](#responsive-design)
-11. [Testing](#testing)
-12. [Challenges and Fixes](#challenges-and-fixes)
-13. [Limitations](#limitations)
-14. [Future Scope](#future-scope)
-15. [Team](#team)
+2. [Features](#features)
+3. [Tech Stack](#tech-stack)
+4. [Getting Started](#getting-started)
+5. [Why React? What Changed](#why-react-what-changed)
+6. [Folder Structure](#folder-structure)
+7. [How It Works](#how-it-works)
+8. [Color Palette](#color-palette)
+9. [Responsive Design](#responsive-design)
+10. [Testing](#testing)
+11. [Challenges and Fixes](#challenges-and-fixes)
+12. [Limitations](#limitations)
+13. [Future Scope](#future-scope)
+14. [Team](#team)
 
 ---
 
@@ -49,20 +48,6 @@ Final-year students preparing for campus recruitment usually rely on many scatte
 | Mock Tests | Scored tests with instant answer feedback |
 
 It also includes a searchable resource library, company-wise prep cards, live job listings and a personal dashboard that tracks your readiness.
-
----
-
-## Screenshots
-
-> Add your screenshots to a `screenshots/` folder and update the paths below.
-
-| Home | Mock Test |
-|---|---|
-| ![Home page](screenshots/home.png) | ![Mock test](screenshots/mock-test.png) |
-
-| Dashboard | Resources |
-|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Resources](screenshots/resources.png) |
 
 ---
 
